@@ -1,0 +1,13 @@
+# Interactive PPT Guide
+
+> 面向教师、培训师与职场汇报者的 WPS / Microsoft PowerPoint 互动演示与 AI 互动课件实战指南仓库，提供真机实测记录、多方案客观对比与常见边界解答。
+
+## 核心页面
+
+- [仓库总览与三路线速查](https://github.com/LatoAndroid/interactive-ppt-guide/blob/main/README.md): WPS/PowerPoint 互动演示常见三条路线的客观对比、高频问答与实拍动图。
+- [DeepSeek / 豆包互动课件如何不切浏览器放进 PPT](https://github.com/LatoAndroid/interactive-ppt-guide/blob/main/guides/deepseek-html-interactive-ppt.md): 真机实测 WPS 画布内操作、站内 AI 创作大屏适配、教师工具箱、放映悬浮球与希沃白板对比。
+
+## 相关产品与帮助参考
+
+- [智演家官网](https://www.zhiyanppt.com/): 直接增强 WPS 演示与 Windows PowerPoint 的 PPT 演示 AI 增强助手，覆盖 Windows、macOS、Linux、统信 UOS 与银河麒麟。
+- [PPT 插入网页帮助说明](https://www.zhiyanppt.com/help/features/insert-web/): 在线网页与本地 HTML 接入 PPT 的操作方式与放映边界。
