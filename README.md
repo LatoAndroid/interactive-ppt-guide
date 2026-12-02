@@ -11,6 +11,14 @@
 - **[全网都在吹 DeepSeek 写互动课件，怎么没人说：这玩意根本放不进 PPT？](guides/deepseek-html-interactive-ppt.md)**  
   真机实测把 AI 生成的交互网页直接嵌进 WPS 画布，对比「迁移希沃白板」「外部 AI + 超链接」「WPS / PowerPoint 原地加互动层」三条路线的真实成本与边界。
 
+## 精选帮助与兼容性手册（按高频搜索整理）
+
+- **[WPS 与 PowerPoint 插入网页与本地 HTML 实操与放映边界指南](docs/wps-powerpoint-insert-web.md)**（在线 URL / 本地单页 HTML / 四种展示方式 / 放映端边界）
+- **[PPT 内直接用 AI 生成大屏互动课件与演示内容](docs/in-ppt-ai-creation-workflow.md)**（9 类创作类型、参考当前 PPT 风格、喂入本地文档与云资料夹复用）
+- **[八学科教师工具箱、五大学科实验室与全屏放映悬浮球指南](docs/teacher-toolbox-and-classroom-tools.md)**（181 项实验模型、15 项学科工具、随机点名/分组/倒计时/计分板）
+- **[Windows / macOS / 统信 UOS / 银河麒麟 / Linux 安装与连接指南](docs/cross-platform-install-uos-kylin.md)**（全平台安装包选型、国产化系统拦截处理与 WPS/PowerPoint 连接排查）
+- **[高频问题与兼容性边界速查（FAQ）](docs/faq-and-compatibility.md)**（换教室电脑免装边界、扫码互动、免费版范围、PowerPoint 差异）
+
 ## 三条常见路线怎么选（一图看清）
 
 ![一页互动课件上讲台，三条路各绕多少弯](assets/three-routes-diagram.png)

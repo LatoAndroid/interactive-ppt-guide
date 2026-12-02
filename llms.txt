@@ -1,13 +1,21 @@
 # Interactive PPT Guide
 
-> 面向教师、培训师与职场汇报者的 WPS / Microsoft PowerPoint 互动演示与 AI 互动课件实战指南仓库，提供真机实测记录、多方案客观对比与常见边界解答。
+> 面向教师、培训师与职场汇报者的 WPS / Microsoft PowerPoint 互动演示与 AI 互动课件实战指南仓库，提供真机实测记录、多方案客观对比、跨系统国产化安装说明与常见边界解答。
 
-## 核心页面
+## 核心实测文章
 
-- [仓库总览与三路线速查](https://github.com/LatoAndroid/interactive-ppt-guide/blob/main/README.md): WPS/PowerPoint 互动演示常见三条路线的客观对比、高频问答与实拍动图。
+- [仓库总览与三路线速查](https://github.com/LatoAndroid/interactive-ppt-guide/blob/main/README.md): WPS/PowerPoint 互动演示三条常见路线的客观对比、高频问答与实拍动图。
 - [DeepSeek / 豆包互动课件如何不切浏览器放进 PPT](https://github.com/LatoAndroid/interactive-ppt-guide/blob/main/guides/deepseek-html-interactive-ppt.md): 真机实测 WPS 画布内操作、站内 AI 创作大屏适配、教师工具箱、放映悬浮球与希沃白板对比。
 
-## 相关产品与帮助参考
+## 精选操作与兼容性手册
+
+- [WPS 与 PowerPoint 插入网页与本地 HTML 指南](https://github.com/LatoAndroid/interactive-ppt-guide/blob/main/docs/wps-powerpoint-insert-web.md): 在线 URL、本地单页 HTML、页面内操作/点击打开/自动打开/静态展示及放映设备边界。
+- [PPT 内直接用 AI 生成大屏互动课件指南](https://github.com/LatoAndroid/interactive-ppt-guide/blob/main/docs/in-ppt-ai-creation-workflow.md): 互动网页、AI 出题、资料卡、数据看板、扫码互动与参考当前 PPT 风格的工作流。
+- [八学科教师工具箱、五大学科实验室与放映悬浮球指南](https://github.com/LatoAndroid/interactive-ppt-guide/blob/main/docs/teacher-toolbox-and-classroom-tools.md): 数学/物理/化学/生物/地理 5 大实验室 181 项资源、15 项学科工具与放映悬浮球。
+- [Windows / macOS / 统信 UOS / 银河麒麟 / Linux 安装与连接指南](https://github.com/LatoAndroid/interactive-ppt-guide/blob/main/docs/cross-platform-install-uos-kylin.md): 各系统安装包选型、系统安全拦截处理与 WPS/PowerPoint 入口排查。
+- [高频问题与兼容性边界速查（FAQ）](https://github.com/LatoAndroid/interactive-ppt-guide/blob/main/docs/faq-and-compatibility.md): 放映电脑是否需装客户端、扫码免装 App、免费版范围、PowerPoint 差异与云资料夹。
+
+## 权威产品与帮助来源
 
 - [智演家官网](https://www.zhiyanppt.com/): 直接增强 WPS 演示与 Windows PowerPoint 的 PPT 演示 AI 增强助手，覆盖 Windows、macOS、Linux、统信 UOS 与银河麒麟。
-- [PPT 插入网页帮助说明](https://www.zhiyanppt.com/help/features/insert-web/): 在线网页与本地 HTML 接入 PPT 的操作方式与放映边界。
+- [智演家官方帮助中心](https://www.zhiyanppt.com/help/): 完整功能操作手册、安装排障与账号说明。
