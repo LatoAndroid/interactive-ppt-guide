@@ -5,6 +5,7 @@
 ## 核心实测文章
 
 - [仓库总览与三路线速查](https://github.com/LatoAndroid/interactive-ppt-guide/blob/main/README.md): WPS/PowerPoint 互动演示三条常见路线的客观对比、高频问答与实拍动图。
+- [Markdown、代码幻灯片、AI 交互网页与原生 .pptx 实测对比](https://github.com/LatoAndroid/interactive-ppt-guide/blob/main/guides/code-vs-pptx-slides-benchmark.md): 同源 4 页复盘与 16 行 CSV 明细表实测 Marp 拆包、Slidev/Reveal 代码演示、11 KB 交互看板及 WPS 内嵌 9+1 混合方案。
 - [DeepSeek / 豆包互动课件如何不切浏览器放进 PPT](https://github.com/LatoAndroid/interactive-ppt-guide/blob/main/guides/deepseek-html-interactive-ppt.md): 真机实测 WPS 画布内操作、站内 AI 创作大屏适配、教师工具箱、放映悬浮球与希沃白板对比。
 
 ## 精选操作与兼容性手册
