@@ -8,6 +8,9 @@
 
 ## 核心实测与对比指南
 
+- **[PPT AI 演讲稿实战指南：为什么一键写备注之后，差距落在“看图与三阶段统筹”](guides/ppt-ai-speaker-notes-workflow.md)**  
+  对照直接手写、WPS 内置演讲备注、通用 AI Agent + 自定义 Skill 与智演家「AI 演讲稿」四条路线，附标准库 OOXML 视觉盲区与备注占位符审计脚本。
+
 - **[都说用 Markdown 和 AI 网页能取代 PPT，我拿同一份真实数据实测了一圈](guides/code-vs-pptx-slides-benchmark.md)**  
   同源 4 页复盘与 16 行真实明细表实跑 Marp、Slidev/Reveal 代码演示、11 KB AI 交互数据看板与原生 `.pptx`，拆包 ZIP/XML 核对导出差异，并在 WPS 演示画布内实拍 9+1 混合方案。
 
