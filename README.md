@@ -49,7 +49,7 @@
 网站禁止嵌入或需要跨软件放映时，建议选「点击打开」或「自动打开」。普通网页链接可用浏览器打开，增强互动窗口、自动打开和放映工具需安装并运行智演家。需要登录的网站请提前在放映电脑上试用。详见[插入网页与放映条件](docs/wps-powerpoint-insert-web.md)。
 
 ### 3. 国产化电脑（统信 UOS / 银河麒麟）也能用吗？
-可以。统信 UOS、银河麒麟、通用 Linux 和 macOS 上使用 WPS 演示，Windows 还支持 Microsoft PowerPoint。按系统和芯片选择[对应安装包](docs/cross-platform-install-uos-kylin.md)。免费账号可插入网页、使用教学工具和普通分享，AI 创作按用量消耗积分。
+可以。统信 UOS、银河麒麟、通用 Linux 和 macOS 上使用 WPS 演示，Windows 还支持 Microsoft PowerPoint。按系统和芯片选择[对应安装包](docs/cross-platform-install-uos-kylin.md)。智演家全功能免费，AI 创作按用量消耗积分。
 
 ## 参考入口
 
