@@ -2,6 +2,8 @@
 
 > 面向教师、培训师与职场汇报者的 WPS / Microsoft PowerPoint 互动演示与 AI 互动课件实战指南仓库，提供真机实测记录、多方案客观对比、跨系统国产化安装说明与常见边界解答。
 
+智演家的「页面内操作」适用于 WPS 演示和 Windows PowerPoint。放映电脑无需安装智演家，需用插入时的同款软件联网打开，网页须允许嵌入。WPS 需支持网页形状。PowerPoint 页内网页需使用 HTTPS，放映时需激活 PowerPoint 并允许 Office 加载项，首次打开可能要确认信任。智演家互动窗口、自动打开和放映工具需安装并运行客户端。
+
 ## 核心实测文章
 
 - [仓库总览与三路线速查](https://github.com/LatoAndroid/interactive-ppt-guide/blob/main/README.md): WPS/PowerPoint 互动演示三条常见路线的客观对比、高频问答与实拍动图。
@@ -11,11 +13,11 @@
 
 ## 精选操作与兼容性手册
 
-- [WPS 与 PowerPoint 插入网页与本地 HTML 指南](https://github.com/LatoAndroid/interactive-ppt-guide/blob/main/docs/wps-powerpoint-insert-web.md): 在线 URL、本地单页 HTML、页面内操作/点击打开/自动打开/静态展示及放映设备边界。
+- [WPS 与 PowerPoint 插入网页与本地 HTML 指南](https://github.com/LatoAndroid/interactive-ppt-guide/blob/main/docs/wps-powerpoint-insert-web.md): 在线 URL、单个 HTML 文件或粘贴源码（上限 32 MiB）、页面内操作/点击打开/自动打开/静态展示及放映设备边界。
 - [PPT 内直接用 AI 生成大屏互动课件指南](https://github.com/LatoAndroid/interactive-ppt-guide/blob/main/docs/in-ppt-ai-creation-workflow.md): 互动网页、AI 出题、资料卡、数据看板、扫码互动与参考当前 PPT 风格的工作流。
-- [八学科教师工具箱、五大学科实验室与放映悬浮球指南](https://github.com/LatoAndroid/interactive-ppt-guide/blob/main/docs/teacher-toolbox-and-classroom-tools.md): 数学/物理/化学/生物/地理 5 大实验室 181 项资源、15 项学科工具与放映悬浮球。
+- [八学科教师工具箱、五大学科实验室与放映悬浮球指南](https://github.com/LatoAndroid/interactive-ppt-guide/blob/main/docs/teacher-toolbox-and-classroom-tools.md): 数学/物理/化学/生物/地理 5 大实验室 共 174 项不同资源、15 项学科工具与放映悬浮球。
 - [Windows / macOS / 统信 UOS / 银河麒麟 / Linux 安装与连接指南](https://github.com/LatoAndroid/interactive-ppt-guide/blob/main/docs/cross-platform-install-uos-kylin.md): 各系统安装包选型、系统安全拦截处理与 WPS/PowerPoint 入口排查。
-- [高频问题与兼容性边界速查（FAQ）](https://github.com/LatoAndroid/interactive-ppt-guide/blob/main/docs/faq-and-compatibility.md): 放映电脑是否需装客户端、扫码免装 App、免费版范围、PowerPoint 差异与云资料夹。
+- [高频问题与兼容性边界速查（FAQ）](https://github.com/LatoAndroid/interactive-ppt-guide/blob/main/docs/faq-and-compatibility.md): 放映电脑是否需装客户端、扫码人数限制、会员积分结转、PowerPoint 差异与云资料夹。
 
 ## 权威产品与帮助来源
 

@@ -8,9 +8,11 @@
 |---|---|---|
 | Windows 10 / 11（64 位） | WPS 演示 + Microsoft PowerPoint | Windows x86_64（`.exe`，自动配置两套入口） |
 | macOS 13.5+（Intel / Apple Silicon） | WPS 演示 | 按芯片选择 macOS Intel / M 系列（`.dmg`） |
-| 统信 UOS | WPS 演示 | 统信 UOS 专用安装包 |
+| 统信 UOS | WPS 演示 | 统信 UOS 专用安装包（按芯片选择） |
 | 银河麒麟 | WPS 演示 | 银河麒麟专用安装包（注意核对芯片架构） |
 | 通用 Linux（64 位 DEB 发行版） | WPS 演示 | 通用 Linux x86_64 / ARM64 `.deb` |
+
+通用 Linux、统信 UOS 和银河麒麟请分别选择对应系统的包，核对 x86_64 或 ARM64 架构。实际可下载版本以[官网下载页](https://www.zhiyanppt.com/download/)为准。
 
 ## 二、常见系统安装拦截的正确处理方式
 

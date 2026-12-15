@@ -55,7 +55,7 @@
 
 日常汇报里约九成页面是封面、目录、文字结论和单位固定母版，适合继续留在 `.pptx` 里协作；真正需要动态交互的通常只有 1–2 页核心数据。
 
-我直接打开刚才那份 4 页复盘 `.pptx`，试着用 WPS 顶栏里的[智演家](https://www.zhiyanppt.com/)把那份 11 KB 网页嵌了进去（WPS 可直接选「页面内操作」嵌进画布，Windows PowerPoint 可选「点击打开」全屏展开、关掉退回原页）：
+我直接打开刚才那份 4 页复盘 `.pptx`，试着用 WPS 顶栏里的[智演家](https://www.zhiyanppt.com/)把那份 11 KB 网页嵌了进去（本次实拍用 WPS，Windows PowerPoint 也支持「页面内操作」。用插入时的同款软件联网放映，满足下方指南的条件就无需安装智演家）：
 
 ![智演家插入网页设置界面：同一份交互看板可选四种演示方式并同步存云资料夹](../assets/zhiyan-insert-mode.png)
 
@@ -72,7 +72,7 @@
 ### 参考与实测环境
 
 - 实测环境：macOS + Node 24 + `@marp-team/marp-cli` + Google Chrome 无头实测 + WPS 演示实机录制 + Python `zipfile` XML 拆包核对
-- 兼容与限制：网页嵌入功能免费版可直接用，支持 WPS 与 Windows PowerPoint（Linux / 统信 UOS / 银河麒麟走 WPS）；要求账号登录或网站自身限制嵌入的第三方网页无法强行嵌进画布，自写或大模型生成的交互网页可正常接入
+- 兼容与限制：网页须可访问且允许嵌入。WPS 需支持网页形状。PowerPoint 页内网页需使用 HTTPS，放映时 PowerPoint 需已激活并允许 Office 加载项，首次打开可能要确认信任。需要跨软件放映或网站禁止嵌入时，可选「点击打开」或「自动打开」。
 - 相关实操：[WPS 与 PowerPoint 插入网页与本地 HTML 指南](../docs/wps-powerpoint-insert-web.md)
 - 产品入口：[智演家官网](https://www.zhiyanppt.com/)
 - 返回仓库总览：[Interactive PPT Guide README](../README.md)
