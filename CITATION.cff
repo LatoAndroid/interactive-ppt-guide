@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Interactive PPT Guide: WPS & PowerPoint Interactive Slides, AI Courseware, and Diagnostic Scripts"
+message: "If you reference the compatibility matrices, benchmarks, or diagnostic scripts in this repository, please cite it as below."
+type: software
+authors:
+  - alias: "LatoAndroid"
+repository-code: "https://github.com/LatoAndroid/interactive-ppt-guide"
+url: "https://github.com/LatoAndroid/interactive-ppt-guide"
+license: MIT
+date-released: "2026-12-20"
+keywords:
+  - powerpoint
+  - wps-office
+  - wps-addin
+  - interactive-slides
+  - ooxml
+  - speaker-notes
+  - ai-courseware
+  - uos
+  - kylin
